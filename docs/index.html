@@ -13,10 +13,11 @@
     }
 
     html, body {
-      height: 100%;
+      min-height: 100%;
     }
 
     body {
+      min-height: 100vh;
       font-family: "Segoe UI", Inter, system-ui, -apple-system, sans-serif;
       background-color: #121114;
       background-image:
@@ -151,6 +152,15 @@
       text-align: center;
     }
 
+    .smartscreen-img {
+      width: 100%;
+      height: auto;
+      display: block;
+      margin-top: 10px;
+      border-radius: 6px;
+      border: 1px solid #2c2932;
+    }
+
     .footer {
       margin-top: 14px;
       padding-top: 14px;
@@ -199,6 +209,7 @@
     <p class="note">
       Jeśli Windows wyświetli ekran ochronny: kliknij <strong>„Więcej informacji”</strong> &rarr; <strong>„Uruchom mimo to”</strong>.
     </p>
+    <img src="smartscreen.jpg" alt="Jak ominąć ekran SmartScreen: 1. Więcej informacji, 2. Uruchom mimo to" class="smartscreen-img" />
 
     <p class="footer">
       Chcesz sprawdzić kod źródłowy launchera? Napisz na PV.
