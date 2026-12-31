@@ -1,21 +1,15 @@
-# Kingdom LifeSteal — Oficjalny Launcher
+# Kingdom LifeSteal
 
-Oficjalny launcher dla serwera Minecraft **Kingdom LifeSteal** (26.4.1, **Fabric**, tryb non-premium / offline-mode).
+Oficjalny launcher serwera **Kingdom LifeSteal** (Minecraft `26.4.1` · Fabric · Windows).
 
-## Pobieranie
+### [→ Strona pobierania](https://wertpl.github.io/Kingdom-Life-Steal/)
+### [→ Pobierz bezpośrednio Kingdom-LifeSteal-Launcher.exe](https://github.com/wertPL/Kingdom-Life-Steal/releases/latest/download/Kingdom-LifeSteal-Launcher.exe)
 
-Przejdź do zakładki **[Releases → Latest](https://github.com/wertPL/Kingdom-Life-Steal/releases/latest)** i pobierz:
-- **Kingdom-LifeSteal-Launcher-Setup-1.0.0.exe** — zalecany instalator Windows (automatyczne aktualizacje), lub
-- **Kingdom-LifeSteal-Launcher-1.0.0.exe** — wersja portable bez instalacji.
+### Jak zacząć?
+1. Pobierz i uruchom `Kingdom-LifeSteal-Launcher.exe` (bez instalacji — sam się aktualizuje).
+2. Zaloguj się kontem Microsoft lub wybierz tryb offline.
+3. Kliknij **Graj** — Java, Minecraft, mody i shadery pobiorą się automatycznie.
 
-## Jak zagrać
-1. Uruchom launcher i wpisz swój nick.
-2. Wybierz ilość RAM-u (domyślnie 4 GB).
-3. Kliknij **GRAJ** — launcher automatycznie pobierze Javę 25, Minecrafta 26.4.1, Fabric Loader oraz wszystkie wymagane mody, resourcepacki i shadery.
-4. W menu głównym gry kliknij **Dołącz na serwer**.
+> Jeśli Windows wyświetli ekran ochronny: kliknij **„Więcej informacji” → „Uruchom mimo to”**.
 
-## Adres serwera
-`kingdomlifesteal.hsrv.pl`
-
----
-*Do wejścia na serwer wymagany jest oficjalny launcher Kingdom LifeSteal.*
+*Chcesz sprawdzić kod źródłowy launchera? Napisz na PV.*
